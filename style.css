@@ -1,0 +1,676 @@
+
+/* ==================================
+   CONFIGURATION GÉNÉRALE
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    line-height: 1.7;
+    background: #fff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.conteneur {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-grise {
+    background: #f4f6fa;
+}
+
+
+/* ==================================
+   EN-TÊTE ET NAVIGATION
+================================== */
+
+.header {
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navigation {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #073b73;
+}
+
+.logo span,
+.footer span {
+    color: #e63946;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 30px;
+    color: #073b73;
+    cursor: pointer;
+}
+
+
+/* ==================================
+   BOUTONS
+================================== */
+
+.bouton {
+    display: inline-block;
+    padding: 11px 22px;
+    border-radius: 6px;
+    background: #073b73;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.bouton:hover {
+    background: #e63946;
+    transform: translateY(-3px);
+}
+
+.principal {
+    background: #e63946;
+}
+
+.principal:hover {
+    background: #073b73;
+}
+
+.secondaire {
+    border: 2px solid white;
+    background: transparent;
+}
+
+.whatsapp {
+    background: #159c57;
+}
+
+
+/* ==================================
+   ACCUEIL
+================================== */
+
+.hero {
+    min-height: 600px;
+    background: linear-gradient(
+        120deg,
+        #062e59,
+        #07529a
+    );
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.surtitre {
+    color: #ffd166;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #ffd166;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #e3edfa;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+
+/* ==================================
+   TITRES DES SECTIONS
+================================== */
+
+.titre-section {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titre-section span {
+    color: #e63946;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.titre-section h2 {
+    font-size: 32px;
+    color: #073b73;
+    margin: 8px 0;
+}
+
+.titre-section p {
+    color: #666;
+}
+
+
+/* ==================================
+   À PROPOS
+================================== */
+
+.apropos-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.apropos-content h3 {
+    font-size: 25px;
+    color: #073b73;
+    margin-bottom: 15px;
+}
+
+.apropos-content p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.apropos-image img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* ==================================
+   CARTES DES SERVICES
+================================== */
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.carte {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.carte:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.13);
+}
+
+.carte > img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+.carte-contenu {
+    padding: 25px;
+}
+
+.carte h3 {
+    color: #073b73;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.carte p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* ==================================
+   FORMATIONS
+================================== */
+
+.formations {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 850px;
+    margin: auto;
+}
+
+.formation-carte {
+    border-top: 5px solid #e63946;
+}
+
+.etiquette {
+    display: inline-block;
+    color: #e63946;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.formation-carte h4 {
+    color: #073b73;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* ==================================
+   GALERIE
+================================== */
+
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.galerie img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: zoom-in;
+    transition: .3s;
+}
+
+.galerie img:hover {
+    transform: scale(1.04);
+}
+
+
+/* ==================================
+   CONTACT
+================================== */
+
+.contact-content {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 45px;
+}
+
+.contact-infos {
+    background: #073b73;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-infos h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-infos p {
+    margin-bottom: 25px;
+}
+
+.contact-content form {
+    padding: 30px;
+    background: #f7f8fa;
+    border-radius: 12px;
+}
+
+.champ {
+    margin-bottom: 18px;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #073b73;
+}
+
+.champ input,
+.champ textarea,
+.champ select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    background: white;
+}
+
+.champ input:focus,
+.champ textarea:focus,
+.champ select:focus {
+    border-color: #073b73;
+    box-shadow: 0 0 0 3px rgba(7,59,115,.1);
+}
+
+.champ textarea {
+    resize: vertical;
+}
+
+#contact-form .bouton {
+    width: 100%;
+    font-size: 16px;
+}
+
+#form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#form-status.success {
+    color: #16834a;
+}
+
+#form-status.error {
+    color: #d62828;
+}
+
+#form-status.loading {
+    color: #073b73;
+}
+
+.honey {
+    position: absolute;
+    left: -9999px;
+}
+
+
+/* ==================================
+   PIED DE PAGE
+================================== */
+
+.footer {
+    background: #062747;
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.footer p {
+    margin: 8px 0;
+    color: #d5e2f0;
+}
+
+
+/* ==================================
+   RETOUR EN HAUT
+================================== */
+
+#retour-haut {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #e63946;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 900;
+}
+
+#retour-haut.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ==================================
+   AGRANDISSEMENT DES IMAGES
+================================== */
+
+#lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    background: rgba(0,0,0,.94);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+    padding: 60px 20px;
+}
+
+#lightbox.active {
+    display: flex;
+}
+
+#image-agrandie {
+    max-width: 90%;
+    max-height: 80vh;
+    object-fit: contain;
+    transition: transform .3s;
+    cursor: zoom-in;
+}
+
+#lightbox button {
+    position: fixed;
+    top: 20px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #e63946;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#fermer-lightbox {
+    right: 20px;
+}
+
+#zoom-plus {
+    right: 75px;
+}
+
+#zoom-moins {
+    right: 130px;
+}
+
+
+/* ==================================
+   ANIMATIONS
+================================== */
+
+.apparition {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s ease;
+}
+
+.apparition.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media(max-width: 900px) {
+
+    .hero-content,
+    .apropos-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .cartes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galerie {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .navigation {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        box-shadow: 0 5px 10px rgba(0,0,0,.1);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .cartes,
+    .formations,
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-boutons {
+        flex-direction: column;
+    }
+
+    .hero-boutons .bouton {
+        text-align: center;
+    }
+
+    .titre-section h2 {
+        font-size: 26px;
+    }
+
+    .contact-content form {
+        padding: 20px;
+    }
+
+    #image-agrandie {
+        max-width: 100%;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
